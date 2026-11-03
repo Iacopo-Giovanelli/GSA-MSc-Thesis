@@ -1,0 +1,463 @@
+
+# Technology Definition #
+
+# Parameters and Units:
+
+    # resource:      limitation over the power output
+    # resource_unit: Defines the unit of numbers provided in resource
+    # energy_eff:    efficiency of power plant             [-]
+    # lifetime:      Life time of the power plant          [year]
+    # energy_cap:    Capital investment of the technology  [$/kW]
+    # om_annual:     Fixed annual O&M cost                 [$/kW]
+    # om_prod:       Variable cost of production           [$/kWh]
+    # om_con:        Variable cost of fuel                 [$/kWh]
+    # energy_cap:    Investment Cost of Technology         [$/kW]
+    # lifetime:      Life time of the Technology           [years]
+    # interest_rate: Interest rate                         [-]
+   
+# Reference: Updated Least Cost Power Development Plan 2017-2035 Report
+
+techs: 
+
+# Supply and Conversion Technologies #
+############################### Technology 1 ###############################
+    Biomass:
+    
+        essentials:
+            color: '#A52A2A'
+            name: 'Biomass'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:
+            energy_eff: 0.35  
+            resource: inf      
+            lifetime: 20   
+                                           
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 70000                    
+                om_prod: 15                                        
+                om_con: 30                   
+                interest_rate: 0.08 
+            co2:
+                om_prod: 133
+
+    ############################### Technology 1 ###############################
+    ############################### Technology 1 ###############################
+    Waste_Supply:
+    
+        essentials:
+            color: '#2980B9'
+            name: 'Waste_Supply'
+            parent: supply
+            carrier_out: Waste                    
+
+        constraints:        
+            lifetime: 200                        
+    ############################### Technology 1 ###############################
+   
+    ############################### Technology 2 ###############################
+    WTE:
+    
+        essentials:
+            color: '#808080'
+            name: 'WTE'
+            parent: conversion
+            carrier_out: Electricity  
+            carrier_in: Waste                  
+
+        constraints:
+            energy_eff: 0.28        
+            lifetime: 20   
+                                                      
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 677500                    
+                om_prod: 33.05                                        
+                om_con: -130.5                   
+                interest_rate: 0.08 
+            co2:
+                om_prod: 555
+
+    ############################### Technology 2 ###############################
+   
+############################### Technology 1 ###############################
+    Biomass_CCS:
+    
+        essentials:
+            color: '#2980B9'
+            name: 'Biomass_CCS'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:
+            energy_eff: 0.3  
+            resource: inf      
+            lifetime: 30   
+                                           
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 230000                    
+                om_prod: 30                                        
+                om_con: 30                   
+                interest_rate: 0.08                       
+
+############################### Technology 2 ###############################
+    NGT:
+    
+        essentials:
+            color: '#FF5100'
+            name: 'NGT'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:
+            energy_eff: 0.56  
+            resource: inf      
+            lifetime: 25                                     
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 10500                    
+                om_prod: 3.15                    
+                om_con: 36.4                   
+                interest_rate: 0.08
+            co2:
+                om_prod: 368
+
+    ############################### Technology 2 ###############################
+    ############################### Technology 2 ###############################
+    NGT_CCS:
+    
+        essentials:
+            color: '#FF5100'
+            name: 'NGT_CCS'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:
+            energy_eff: 0.48  
+            resource: inf      
+            lifetime: 25                                     
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 22000                    
+                om_prod: 6                    
+                om_con: 36.4                   
+                interest_rate: 0.08
+            co2:
+                om_prod: 36.8
+    ############################### Technology 2 ###############################
+    Import:
+    
+        essentials:
+            color: '#295FB9'
+            name: 'Import'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:
+            energy_eff: 1  
+            resource: inf
+            lifetime: 1                                              
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 0                    
+                om_prod: 80         #0.076        #0.096                                       
+                interest_rate: 0
+
+#######################################  
+ 
+############################### Technology 2 ###############################
+    Oil:
+    
+        essentials:
+            color: '#0F4C5C'
+            name: 'Oil'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:
+            energy_eff: 0.35  
+            resource: inf      
+            lifetime: 35   
+                                           
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 32000                    
+                om_prod: 23                    
+                om_con: 10                  
+                interest_rate: 0.08
+            co2:
+                om_prod: 549
+
+#######################################
+############################### Technology 2 ###############################
+    Coal:
+    
+        essentials:
+            color: '#000000'
+            name: 'Coal'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:
+            energy_eff: 0.4  
+            resource: inf      
+            lifetime: 35   
+                                           
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 33000                    
+                om_prod: 23                    
+                om_con: 9.46                  
+                interest_rate: 0.08
+            co2:
+                om_prod: 870  
+
+#######################################
+
+     ############################### Technology 2 ###############################
+    Geothermal:
+    
+        essentials:
+            color: '#FF0000'
+            name: 'Geothermal'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:  
+            resource: inf      
+            lifetime: 50   
+                                           
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 170000                   
+                om_prod: 0                    
+                om_con: 0                   
+                interest_rate: 0.08 
+
+######################################
+     ############################### Technology 2 ###############################
+    Hydro_dam:
+    
+        essentials:
+            color: '#0076F0'
+            name: 'Hydro_dam'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:      
+            lifetime: 80   
+            resource: file=Hydro.csv
+            resource_unit: energy_per_cap                               
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 55000                    
+                om_prod: 0                    
+                om_con: 0                   
+                interest_rate: 0.08        
+######################################
+    Hydro_ror:
+    
+        essentials:
+            color: '#0076F0'
+            name: 'Hydro_ror'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:      
+            lifetime: 30   
+            resource: file=Hydro.csv
+            resource_unit: energy_per_cap                               
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 100000                    
+                om_prod: 0                    
+                om_con: 0                   
+                interest_rate: 0.08        
+######################################
+     ############################### Technology 2 ###############################
+    PHS:
+    
+        essentials:
+            color: '#0076C0'
+            name: 'PHS'
+            parent: storage
+            carrier_in: Electricity
+            carrier_out: Electricity                    
+
+        constraints:      
+            lifetime: 50 
+            flow_in_eff: 0.85
+            flow_out_eff: 0.85
+            storage_loss: 0                                
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 48000                   
+                interest_rate: 0.08        
+######################################
+     ############################### Technology 2 ###############################
+    Wind_onshore:
+    
+        essentials:
+            color: '#00C0C0'
+            name: 'Wind_onshore'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:     
+            lifetime: 20   
+            resource: file=Wind.csv
+            resource_unit: energy_per_cap                               
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 38000                    
+                om_prod: 0                    
+                om_con: 0                   
+                interest_rate: 0.08     
+
+     ############################### Technology 2 ###############################
+   
+     ############################### Technology 2 ###############################
+    Wind_offshore:
+    
+        essentials:
+            color: '#0000FF'
+            name: 'Wind_offshore'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:     
+            lifetime: 30   
+            resource: file=Wind.csv
+            resource_unit: energy_per_cap                              
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 25000                    
+                om_prod: 0                    
+                om_con: 0                   
+                interest_rate: 0.08
+
+  
+     ############################## Technology 2 ###############################
+
+    PV_utility:
+    
+        essentials:
+            color: '#FFD700'
+            name: 'PV_utility'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:      
+            lifetime: 25   
+                                           
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 19000                    
+                om_prod: 0                    
+                om_con: 0                   
+                interest_rate: 0.08 
+
+     ############################### Technology 2 ###############################
+
+    SMR:
+    
+        essentials:
+            color: '#FFF700'
+            name: 'SMR'
+            parent: supply
+            carrier_out: Electricity                    
+
+        constraints:      
+            lifetime: 35                                         
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 124000                    
+                om_prod: 20.65                    
+                om_con: 7                  
+                interest_rate: 0.08 
+
+#####################################
+
+     ############################### Technology 2 ###############################
+     
+    BESS:
+    
+        essentials:
+            color: '#009E62'
+            name: 'BESS'
+            parent: storage
+            carrier_in: Electricity
+            carrier_out: Electricity                    
+
+        constraints:      
+            lifetime: 25 
+            energy_cap_per_storage_cap_min: 0.125
+            energy_cap_per_storage_cap_max: 1
+            flow_in_eff: 0.925
+            flow_out_eff: 0.925
+            storage_loss: 0.001 
+            storage_initial: 0.5 
+            storage_discharge_depth: 0.2                                
+                                     
+        costs:
+            monetary:    
+                energy_cap: 0
+                om_annual: 4000                   
+                interest_rate: 0.08
+
+     ############################### Technology 2 ###############################
+   
+######################################                
+# Consuming Technologies #
+
+#################################### Electricity ####################################
+    region demand:
+    
+        essentials:
+            name: 'region demand'
+            color: '#000000'
+            parent: demand
+            carrier_in: Electricity
+
+        constraints:
+            resource: file=Demand.csv
+
+
+            
+
+                
+

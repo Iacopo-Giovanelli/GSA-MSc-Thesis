@@ -1,0 +1,91 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python environments
+.venv/
+venv/
+env/
+conda-env/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~$*
+temp/
+tmp/
+
+# Environment variables and credentials
+.env
+.env.*
+credentials.*
+secrets.*
+*.token
+
+# Calliope outputs and solver files
+*.nc
+*.nc4
+*.netcdf
+*.lp
+*.mps
+*.sol
+calliope_cache/
+.cache/
+
+# Complete model runs
+runs/
+raw_results/
+full_results/
+solver_output/
+results_*/
+*_full/
+
+# Large archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# Original per-run results
+operational_indicators_recalculated_new.xlsx
+realized_inputs.csv
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# Machine-specific configuration
+local_config.yaml
+local_paths.yaml
+paths.yaml
+
+# Temporary repository preparation folders
+Thesis_Repository_Source/
+Morris_results_analysis_only/
+
+# Generated nominal model outputs
+results/nominal/*
+!results/nominal/*/
+!results/nominal/*/.gitkeep
+
+# Generated Morris model outputs
+results/model_runs/
+
+# Local preparation inventories
+docs/inventories/

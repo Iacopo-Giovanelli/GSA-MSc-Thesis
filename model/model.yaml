@@ -1,0 +1,78 @@
+#######################################################################################
+# 2/14/2024                                                                           #
+# updated transmission capacity (2023) and generation plants (2019)                  #
+#######################################################################################
+
+# Model configuration: all settings that affect the built model
+
+########################################################################
+#                              IMPORTS                                 #
+# All the files that define the model configuration should be imported #
+########################################################################
+
+import: 
+    
+    - 'Model_config/Location_Constraints.yaml'
+    - 'Model_config/Transmission_links.yaml'
+    - 'Model_config/Technologies.yaml'
+    - 'Scenarios/scenarios.yaml'
+    
+########################################################################
+#                                MODEL                                 #
+#                      General settings of the model                   #
+########################################################################
+
+model:
+    name: 'Kenya 4 Nodes Model'
+    calliope_version: 0.6.10
+    timeseries_data_path: 'Timeseries'
+    timeseries_datetime_format: '%Y/%m/%d %H:%M:%S'   
+    subset_time: ['2019-01-01 00:00:00', '2019-12-31 23:59:59']
+    
+    # Carbon Cap opzione 1
+    # group_constraints:
+    #     carbon_cap:
+    #         techs: ['Biomass_PP', 'WTE_PP', 'WTE_New_PP', 'Biomass_New_PP', 'NGT', 'Oil_PP', 'Coal_PP', 'Coal_USC_PP']
+    #         cost_max:
+    #             co2: 100000000
+
+    # Carbon Cap opzione 2
+    # group_constraints:
+    #     carbon_cap:
+    #         cost_max:
+    #             co2: 100000000  # valore massimo in kgCO2 per tutto il sistema
+
+########################################################################
+#                                RUN                                   #
+#          All settings that affect how the built model is run         #
+########################################################################
+
+
+run:
+
+    mode: operate  # Choices: plan, operate
+
+    operation:
+        horizon: 48
+        window: 24
+                
+        ####################################
+        #        Defining the solver       #
+        #         glpk: free solver        #             
+        ####################################
+        
+    solver: gurobi
+    solver_options:
+        NumericFocus: 1
+    ensure_feasibility: False # Switches on the "unmet demand" constraint        
+    bigM: 1e6                  # Sets the scale of unmet demand, which cannot be too high,
+                               # otherwise the optimisation will not converge
+    zero_threshold: 1e-10      # Any value coming out of the backend that is smaller than this, will be set to zero        
+    objective_options: {'cost_class': {'monetary': 1, 'co2': 0.1}, 'sense': minimize}      
+        
+        
+        
+        
+        
+        
+        

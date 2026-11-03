@@ -1,0 +1,10 @@
+﻿pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+scipy
+SALib
+scikit-learn
+statsmodels
+ema-workbench

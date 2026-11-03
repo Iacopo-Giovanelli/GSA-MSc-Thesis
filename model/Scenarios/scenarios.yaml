@@ -1,0 +1,71 @@
+
+scenarios: 
+    
+    BAU: ['import_limit']
+    PNIEC_2030: ['pniec_2030', 'import_limit']
+    DDS_GA_IT_2040: ['dds_ga_it_2040', 'import_limit']
+    DDS_DE_IT_2040: ['dds_de_it_2040', 'import_limit']
+    PNIEC_NUC_2050: ['pniec_nuc_2050', 'import_limit']
+    PNIEC_RES_2050: ['pniec_res_2050', 'import_limit']
+
+overrides:
+    
+    pniec_2030:
+        import: 
+            - 'Scenarios/overrides/PNIEC_2030.yaml'
+    
+    dds_ga_it_2040:
+        import: 
+            - 'Scenarios/overrides/DDS_GA_IT_2040.yaml'
+    
+    dds_de_it_2040:
+        import: 
+            - 'Scenarios/overrides/DDS_DE_IT_2040.yaml'
+    
+    pniec_nuc_2050:
+        import: 
+            - 'Scenarios/overrides/PNIEC_NUC_2050.yaml'
+    
+    pniec_res_2050:
+        import: 
+            - 'Scenarios/overrides/PNIEC_RES_2050.yaml'
+
+    import_limit:
+        group_constraints:
+            import_limit_nord:
+                techs: ['Import']
+                locs: ['Nord']
+                demand_share_max:
+                    Electricity: 0.177
+
+            import_limit_centro_sud:
+                techs: ['Import']
+                locs: ['Centro_Sud']
+                demand_share_max:
+                    Electricity: 0.056
+
+            import_limit_sud:
+                techs: ['Import']
+                locs: ['Sud']
+                demand_share_max:
+                    Electricity: 0.136
+
+            import_limit_sicilia:
+                techs: ['Import']
+                locs: ['Sicilia']
+                demand_share_max:
+                    Electricity: 0.076
+  
+
+        
+   
+
+
+
+        
+        
+        
+        
+        
+        
+        

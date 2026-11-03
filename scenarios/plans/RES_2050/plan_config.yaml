@@ -1,0 +1,23 @@
+﻿# Configurazione di UN SOLO piano nazionale
+plan_name: RES2050
+scenario: PNIEC_RES_2050
+base_model_dir: ../../../model
+model_file: model.yaml
+model_config_subdir: Model_config
+timeseries_subdir: Timeseries
+location_constraints_file: Location_Constraints.yaml
+transmission_links_file: Transmission_links.yaml
+carrier: Electricity
+
+factors_csv: factors.csv
+indicators_script: ../../../scripts/postprocessing/Indicators.py
+output_dir: ../../../../Morris_results/RES2050
+
+candidate_trajectories: 1000
+selected_trajectories: 10
+seed: 410
+bess_energy_cap_ratio: 0.25
+keep_raw_calliope_csv: true
+keep_model_copy: false
+stop_on_error: false
+

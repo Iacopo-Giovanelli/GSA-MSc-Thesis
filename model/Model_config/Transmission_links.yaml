@@ -1,0 +1,130 @@
+
+# Transmission Grid and the connections Definition #
+
+# Parameters and Units:
+
+    # energy_cap_equals:  Capacity of Grid          [kW]
+    # distance:           Distance Between 2 Nodes  [hundreds of km]   
+
+techs:
+
+
+############################### Grid Type 1 ############################### 
+    HV:
+        essentials:
+            name: 'HV'
+            parent: transmission
+            carrier: Electricity
+            color: '#00BFFF'
+        constraints:
+            energy_eff_per_distance: 1
+            lifetime: 40
+        costs:
+            monetary:
+                energy_cap: 0  
+                om_prod: 0.0002
+                interest_rate: 0.08
+
+    Submarine:
+        essentials:
+            name: 'Submarine'
+            parent: transmission
+            carrier: Electricity
+            color: '#00BFFF'
+        constraints:
+            energy_eff_per_distance: 1
+            lifetime: 100
+        costs:
+            monetary:
+                energy_cap: 17000  
+                om_prod: 0.0002
+                interest_rate: 0.08
+               
+            
+                
+###########################################################################
+                
+links:                             
+                            
+# Connection of Nodes
+
+                
+    Nord,Centro_Nord:
+        techs:
+            HV:
+                constraints: 
+                    energy_cap_equals: 4300                 
+                distance: 2.5 #100 km                                                   
+
+    Centro_Nord,Sardegna:
+        techs:
+            Submarine:
+                constraints: 
+                    energy_cap_equals: 400                 
+                distance: 3 #100 km                                                                       
+
+    Centro_Nord,Centro_Sud:
+        techs:
+            HV:
+                constraints: 
+                    energy_cap_equals: 3000                
+                distance: 2.3 #100 km   
+
+    Centro_Sud,Sardegna:
+        techs:
+            Submarine:
+                constraints: 
+                    energy_cap_equals: 1000                
+                distance: 4.2 #100 km                                                                         
+
+    Centro_Sud,Sud:
+        techs:
+            HV:
+                constraints:
+                    energy_cap_equals: 5200                
+                distance: 3.7 #100 km 
+
+    Sud,Calabria:
+        techs:
+            HV:
+                constraints: 
+                    energy_cap_equals: 2400                 
+                distance: 3.5 #100 km    
+
+    Sicilia,Calabria:
+        techs:
+            HV:
+                constraints: 
+                    energy_cap_equals: 1600                
+                distance: 2 #100 km 
+
+# ######### Thyrrenian Link ################
+    Sicilia,Sardegna:
+        techs:
+            Submarine:
+                constraints: 
+                    energy_cap_equals: 0                 
+                distance: 4.8 #100 km  
+
+    Sicilia,Centro_Sud:
+        techs:
+            Submarine:
+                constraints: 
+                    energy_cap_equals: 0                 
+                distance: 4.9 #100 km 
+
+################ Milano_Mont'alto ############
+    Nord,Centro_Sud:
+        techs:
+            HV:
+                constraints: 
+                    energy_cap_equals: 0            #2100000                 
+                distance: 5 #100 km 
+
+# ################ Dorsale Adriatica ############
+    Nord,Sud:
+        techs:
+            HV:
+                constraints: 
+                    energy_cap_equals: 0             #2100000                 
+                distance: 5 #100 km                                                                                      

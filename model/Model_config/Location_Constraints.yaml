@@ -1,0 +1,546 @@
+
+# Location Definition #
+
+# Parameters:
+
+    # lat: Latitude of the location
+    # lon: Longtitude of the location 
+    # energy_cap_equals: Real Capacity [kW]
+
+# Defining the locations 
+
+locations:
+
+################################### CN ##################################                                                   
+    Centro_Nord:
+        
+        # Available Technologies
+        techs:
+
+            
+            Biomass:
+                constraints:
+                    energy_cap_equals: 171
+                    resource: inf
+
+            Waste_Supply:
+                constraints:
+                    resource: 60351.3445
+
+            WTE:
+                constraints:
+                    energy_cap_equals: 76
+
+            Geothermal:
+                constraints:
+                    energy_cap_equals: 995
+                    resource: inf 
+
+            Hydro_ror:
+                constraints:
+                    energy_cap_equals: 294
+                    resource: file=Ror.csv:Centro_Nord_p2
+                    resource_unit: energy
+
+            Hydro_dam:
+                constraints:
+                    energy_cap_equals: 389
+                    resource: file=Dam.csv:Centro_Nord_p2
+                    resource_unit: energy
+
+            PV_utility:
+                constraints:
+                    energy_cap_equals: 3537
+                    resource: file=Solar.csv:Centro_Nord_p2 
+                    resource_unit: energy_per_cap
+
+            Wind_onshore:
+                constraints:
+                    energy_cap_equals: 165.7
+                    resource: file=Wind_onshore.csv:Centro_Nord_p2 
+                    resource_unit: energy_per_cap     
+
+            # Wind_offshore:
+            #     constraints:
+            #         energy_cap_equals: 0
+            #         resource: file=Wind_offshore.csv:Centro_Nord
+            #         resource_unit: energy_per_cap 
+
+            NGT:               
+                constraints:
+                    energy_cap_equals: 3124.8
+                    resource: inf
+
+            Oil:               
+                constraints:
+                    energy_cap_equals: 100
+                    resource: inf
+
+            SMR:
+                constraints:
+                    energy_cap_equals: 0
+                    resource: inf
+
+            BESS:
+                constraints:
+                    storage_cap_equals: 1058         
+
+            region demand:
+                constraints:
+                    resource: file=Demand_BAU.csv:Centro_Nord_p3
+                    
+################################### CS ##################################        
+    Centro_Sud:
+        
+        # Available Technologies
+        techs:
+
+            
+            Biomass:
+                constraints:
+                    energy_cap_equals: 526
+                    resource: inf
+
+            Waste_Supply:
+                constraints:
+                    resource: 308812.4683
+                      
+            WTE:
+                constraints:
+                    energy_cap_equals: 134
+
+            Hydro_ror:
+                constraints:
+                    energy_cap_equals: 675
+                    resource: file=Ror.csv:Centro_Sud_p2
+                    resource_unit: energy
+
+            Hydro_dam:
+                constraints:
+                    energy_cap_equals: 1743
+                    resource: file=Dam.csv:Centro_Sud_p2
+                    resource_unit: energy
+
+            PHS:
+                constraints:
+                    energy_cap_equals: 1000
+                    storage_cap_equals: 5739
+
+            PV_utility:
+                constraints:
+                    energy_cap_equals: 8213
+                    resource: file=Solar.csv:Centro_Sud_p2  
+                    resource_unit: energy_per_cap
+
+            Wind_onshore:
+                constraints:
+                    energy_cap_equals: 2610
+                    resource: file=Wind_onshore.csv:Centro_Sud_p2 
+                    resource_unit: energy_per_cap
+
+            # Wind_offshore:
+            #     constraints: 
+            #         energy_cap_equals: 0
+            #         resource: file=Wind_offshore.csv:Lazio
+            #         resource_unit: energy_per_cap                  
+
+            NGT:               
+                constraints:
+                    energy_cap_equals: 7720
+                    resource: inf
+
+
+            Coal:               
+                constraints:
+                    energy_cap_equals: 1980
+                    resource: inf
+
+            SMR:
+                constraints:
+                    energy_cap_equals: 0
+                    resource: inf
+
+            BESS:
+                constraints:
+                    storage_cap_equals: 2761 
+
+            Import:
+                constraints:
+                    energy_cap_equals: 600
+                    demand_share_max: 0.056                    
+
+            region demand:
+                constraints:
+                    resource: file=Demand_BAU.csv:Centro_Sud_p3
+################################### N ##################################
+    Nord:
+        
+        # Available Technologies
+        techs:
+
+            
+            Biomass:
+                constraints:
+                    energy_cap_equals: 2432
+                    resource: inf
+
+            Waste_Supply:
+                constraints:
+                    resource: 1636300.419
+
+            WTE:
+                constraints:
+                    energy_cap_equals: 773
+
+            Hydro_ror:
+                constraints:
+                    energy_cap_equals: 5711
+                    resource: file=Ror.csv:Nord_p2
+                    resource_unit: energy
+
+            Hydro_dam:
+                constraints:
+                    energy_cap_equals: 8663
+                    resource: file=Dam.csv:Nord_p2
+                    resource_unit: energy
+
+            PHS:
+                constraints:
+                    energy_cap_equals: 2403
+                    storage_cap_equals: 43145
+
+            PV_utility:
+                constraints:
+                    energy_cap_equals: 21235
+                    resource: file=Solar.csv:Nord_p2 
+                    resource_unit: energy_per_cap
+
+            Wind_onshore:
+                constraints:
+                    energy_cap_equals: 225
+                    resource: file=Wind_onshore.csv:Nord_p2 
+                    resource_unit: energy_per_cap
+
+            # Wind_offshore:
+            #     constraints:
+            #         energy_cap_equals: 0
+            #         resource: file=Wind_offshore.csv:Nord
+            #         resource_unit: energy_per_cap 
+
+            NGT:               
+                constraints:
+                    energy_cap_equals: 28928
+                    resource: inf
+
+            SMR:
+                constraints:
+                    energy_cap_equals: 0
+                    resource: inf
+
+            BESS:
+                constraints:
+                    storage_cap_equals: 9395 
+
+            Import:
+                constraints:
+                    energy_cap_equals: 11600
+                    demand_share_max: 0.177                
+
+            region demand:
+                constraints:
+                    resource: file=Demand_BAU.csv:Nord_p3
+                                                                                               
+################################### S ##################################
+    Sud:
+        
+        # Available Technologies
+        techs:
+
+            
+            Biomass:
+                constraints:
+                    energy_cap_equals: 490
+                    resource: inf
+
+            Waste_Supply:
+                constraints:
+                    resource: 102851.9787
+                      
+            WTE:
+                constraints:
+                    energy_cap_equals: 142
+
+            Hydro_dam:
+                constraints:
+                    energy_cap_equals: 178
+                    resource: file=Dam.csv:Sud_p2
+                    resource_unit: energy
+
+            PV_utility:
+                constraints:
+                    energy_cap_equals: 5129
+                    resource: file=Solar.csv:Sud_p2  
+                    resource_unit: energy_per_cap
+
+            Wind_onshore:
+                constraints:
+                    energy_cap_equals: 5808
+                    resource: file=Wind_onshore.csv:Sud_p2 
+                    resource_unit: energy_per_cap
+
+            # Wind_offshore:
+            #     constraints:
+            #         energy_cap_equals: 30
+            #         resource: file=Wind_offshore.csv:Sud
+            #         resource_unit: energy_per_cap 
+
+            NGT:               
+                constraints:
+                    energy_cap_equals: 5536
+                    resource: inf
+                    
+
+            Coal:               
+                constraints:
+                    energy_cap_equals: 1980
+                    resource: inf
+
+            SMR:
+                constraints:
+                    energy_cap_equals: 0
+                    resource: inf
+
+            BESS:
+                constraints:
+                    storage_cap_equals: 817 
+
+            Import:
+                constraints:
+                    energy_cap_equals: 500
+                    demand_share_max: 0.136               
+
+            region demand:
+                constraints:
+                    resource: file=Demand_BAU.csv:Sud_p3
+                                                                                               
+################################### Sa ##################################                                                                                               
+    Sardegna:
+        
+        # Available Technologies
+        techs:
+
+            
+            Biomass:
+                constraints:
+                    energy_cap_equals: 133
+                    resource: inf
+
+            Waste_Supply:
+                constraints:
+                    resource: 309844.3049
+
+            WTE:
+                constraints:
+                    energy_cap_equals: 35
+
+            Hydro_ror:
+                constraints:
+                    energy_cap_equals: 82
+                    resource: file=Ror.csv:Sardegna_p2
+                    resource_unit: energy
+
+            Hydro_dam:
+                constraints:
+                    energy_cap_equals: 393
+                    resource: file=Dam.csv:Sardegna_p2
+                    resource_unit: energy
+
+            PV_utility:
+                constraints:
+                    energy_cap_equals: 2057
+                    resource: file=Solar.csv:Sardegna_p2  
+                    resource_unit: energy_per_cap
+
+            Wind_onshore:
+                constraints:
+                    energy_cap_equals: 1267
+                    resource: file=Wind_onshore.csv:Sardegna_p2 
+                    resource_unit: energy_per_cap
+
+            # Wind_offshore:
+            #     constraints:
+            #         energy_cap_equals: 0
+            #         resource: file=Wind_offshore.csv:Sardegna_Est
+            #         resource_unit: energy_per_cap
+
+            NGT:               
+                constraints:
+                    energy_cap_equals: 799
+                    resource: inf
+
+            Coal:               
+                constraints:
+                    energy_cap_equals: 1230
+                    resource: inf
+
+            Oil:               
+                constraints:
+                    energy_cap_equals: 140
+                    resource: inf
+
+            SMR:
+                constraints:
+                    energy_cap_equals: 0
+                    resource: inf
+
+            BESS:
+                constraints:
+                    storage_cap_equals: 3550             
+
+            region demand:
+                constraints:
+                    resource: file=Demand_BAU.csv:Sardegna_p3
+                                                                                               
+################################### Sicilia ##################################
+    Sicilia:
+        
+        # Available Technologies
+        techs:
+
+            
+            Biomass:
+                constraints:
+                    energy_cap_equals: 104
+                    resource: inf
+
+            Hydro_ror:
+                constraints:
+                    energy_cap_equals: 92
+                    resource: file=Ror.csv:Sicilia_p2
+                    resource_unit: energy
+
+            Hydro_dam:
+                constraints:
+                    energy_cap_equals: 42
+                    resource: file=Dam.csv:Sicilia_p2
+                    resource_unit: energy
+
+            PHS:
+                constraints:
+                    energy_cap_equals: 583
+                    storage_cap_equals: 4116
+
+            PV_utility:
+                constraints:
+                    energy_cap_equals: 3775
+                    resource: file=Solar.csv:Sicilia_p2   
+                    resource_unit: energy_per_cap
+
+            Wind_onshore:
+                constraints:
+                    energy_cap_equals: 2506
+                    resource: file=Wind_onshore.csv:Sicilia_p2 
+                    resource_unit: energy_per_cap
+
+            # Wind_offshore:
+            #     constraints:
+            #         energy_cap_equals: 0
+            #         resource: file=Wind_offshore.csv:Sicilia_SX
+            #         resource_unit: energy_per_cap  
+
+            NGT:               
+                constraints:
+                    energy_cap_equals: 3934
+                    resource: inf
+
+            Oil:        
+                constraints:
+                    energy_cap_equals: 1215
+                    resource: inf
+
+            SMR:
+                constraints:
+                    energy_cap_equals: 0
+                    resource: inf
+
+            BESS:
+                constraints:
+                    storage_cap_equals: 883 
+
+            Import:
+                constraints:
+                    energy_cap_equals: 0
+                    demand_share_max: 0.076        
+
+            region demand:
+                constraints:
+                    resource: file=Demand_BAU.csv:Sicilia_p3
+                                                                                               
+################################### Calabria ##################################
+    Calabria:
+        
+        # Available Technologies
+        techs:
+
+            
+            Biomass:
+                constraints:
+                    energy_cap_equals: 218
+                    resource: inf
+
+            Waste_Supply:
+                constraints:
+                    resource: 26211.31405
+                      
+            WTE:
+                constraints:
+                    energy_cap_equals: 60
+
+            Hydro_ror:
+                constraints:
+                    energy_cap_equals: 90.142
+                    resource: file=Ror.csv:Calabria_p2
+                    resource_unit: energy
+                    
+            Hydro_dam:
+                constraints:
+                    energy_cap_equals: 796.858
+                    resource: file=Dam.csv:Calabria_p2
+                    resource_unit: energy
+
+            PV_utility:
+                constraints:
+                    energy_cap_equals: 1006
+                    resource: file=Solar.csv:Calabria_p2  
+                    resource_unit: energy_per_cap
+
+            Wind_onshore:
+                constraints:
+                    energy_cap_equals: 1250
+                    resource: file=Wind_onshore.csv:Calabria_p2 
+                    resource_unit: energy_per_cap
+
+            # Wind_offshore:
+            #     constraints:
+            #         energy_cap_equals: 0
+            #         resource: file=Wind_offshore.csv:Calabria
+            #         resource_unit: energy_per_cap 
+
+            NGT:               
+                constraints:
+                    energy_cap_equals: 3629
+                    resource: inf
+
+            SMR:
+                constraints:
+                    energy_cap_equals: 0
+                    resource: inf
+
+            BESS:
+                constraints:
+                    storage_cap_equals: 343
+
+            region demand:
+                constraints:
+                    resource: file=Demand_BAU.csv:Calabria_p3
+                                                                                               
