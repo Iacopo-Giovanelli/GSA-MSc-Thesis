@@ -49,11 +49,12 @@ the Italian electricity market zones.
 
 The analysis includes:
 
-- operation of alternative national capacity plans;
+- operation of 5 alternative national capacity plans;
+- selection of 10 morris trajectories out of 1000 generated;
 - simulation of 350 uncertainty scenarios per plan;
 - calculation and validation of operational indicators;
 - global sensitivity analysis using the Morris method;
-- robustness assessment under deep uncertainty;
+- vulnerability assessment under deep uncertainty;
 - scenario discovery using the Patient Rule Induction Method;
 - comparison of operational costs, carbon dioxide emissions and natural gas
   dependence.
