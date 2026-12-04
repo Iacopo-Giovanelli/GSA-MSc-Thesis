@@ -114,7 +114,7 @@ Distributed under the GNU General Public License v3.0. See [`LICENSE`](LICENSE) 
 [license-shield]: https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge
 [license-url]: https://github.com/iacopogiovanelli/GSA-MSc-Thesis/blob/main/LICENSE
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/linkedin_username
+[linkedin-url]: https://www.linkedin.com/in/iacopogiovanelli/
 [product-screenshot]: images/screenshot.png
 [Python-badge]: https://img.shields.io/badge/Python-3.9-3776AB?style=for-the-badge&logo=python&logoColor=white
 [Python-url]: https://www.python.org/
