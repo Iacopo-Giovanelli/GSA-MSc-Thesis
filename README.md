@@ -4,7 +4,7 @@
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
-[![project_license][license-shield]][license-url]
+[![License][license-shield]][license-url]
 [![LinkedIn][linkedin-shield]][linkedin-url]
 
 <br />
@@ -99,20 +99,20 @@ Citation metadata will be provided in `CITATION.cff`.
 
 ## Licence
 
-Software and data licences will be assigned after verification of the licensing conditions of all external datasets.
+Distributed under the GNU General Public License v3.0. See [`LICENSE`](LICENSE) for more information.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-[contributors-shield]: https://img.shields.io/github/contributors/github_username/repo_name.svg?style=for-the-badge
+[contributors-shield]: https://img.shields.io/github/contributors/iacopogiovanelli/GSA-MSc-Thesis.svg?style=for-the-badge
 [contributors-url]: https://github.com/iacopogiovanelli/GSA-MSc-Thesis/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/github_username/repo_name.svg?style=for-the-badge
+[forks-shield]: https://img.shields.io/github/forks/iacopogiovanelli/GSA-MSc-Thesis.svg?style=for-the-badge
 [forks-url]: https://github.com/iacopogiovanelli/GSA-MSc-Thesis/network/members
-[stars-shield]: https://img.shields.io/github/stars/github_username/repo_name.svg?style=for-the-badge
+[stars-shield]: https://img.shields.io/github/stars/iacopogiovanelli/GSA-MSc-Thesis.svg?style=for-the-badge
 [stars-url]: https://github.com/iacopogiovanelli/GSA-MSc-Thesis/stargazers
-[issues-shield]: https://img.shields.io/github/issues/github_username/repo_name.svg?style=for-the-badge
+[issues-shield]: https://img.shields.io/github/issues/iacopogiovanelli/GSA-MSc-Thesis.svg?style=for-the-badge
 [issues-url]: https://github.com/iacopogiovanelli/GSA-MSc-Thesis/issues
-[license-shield]: https://img.shields.io/github/license/github_username/repo_name.svg?style=for-the-badge
-[license-url]: https://github.com/iacopogiovanelli/GSA-MSc-Thesis/blob/master/LICENSE.txt
+[license-shield]: https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge
+[license-url]: https://github.com/iacopogiovanelli/GSA-MSc-Thesis/blob/main/LICENSE
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
 [linkedin-url]: https://linkedin.com/in/linkedin_username
 [product-screenshot]: images/screenshot.png
